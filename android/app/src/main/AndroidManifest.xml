@@ -26,22 +26,24 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
-        <!-- Onboarding / Splash -->
+        <!-- Main Activity (Tender discovery: search, filters, sort) -->
+        <!-- Made the launch activity MAIN/LAUNCHER so the app starts on the Home screen
+             (skips onboarding). Revert this when you want onboarding back. -->
         <activity
-            android:name=".OnboardingActivity"
-            android:exported="true">
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
 
-        <!-- Main Activity (Tender discovery: search, filters, sort) -->
+        <!-- Onboarding / Splash (kept in tree but not the launcher) -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:launchMode="singleTop"
-            android:windowSoftInputMode="adjustResize" />
+            android:name=".OnboardingActivity"
+            android:exported="true" />
 
         <!-- Tender Detail Activity (deep-linkable: tenderbase://tender/{id}) -->
         <activity
