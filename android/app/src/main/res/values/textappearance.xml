@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================
+         TENDERBASE DESIGN SYSTEM — TYPOGRAPHY
+         Uses system sans-serif as Inter-equivalent.
+         ============================================================ -->
+
+    <!-- Fonts -->
+    <style name="tbFontDisplay">
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="tbFontBody">
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- ============================================================
+         DISPLAY — Large headings, hero numbers
+         ============================================================ -->
+    <style name="tbTextDisplayLarge" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">1.1</item>
+    </style>
+
+    <style name="tbTextDisplayMedium" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="tbTextDisplaySmall" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <!-- ============================================================
+         TITLE — Page titles, section headings
+         ============================================================ -->
+    <style name="tbTextTitleLarge" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="tbTextTitleMedium" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+
+    <style name="tbTextTitleSmall" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <!-- ============================================================
+         LABEL — Section heads, card titles
+         ============================================================ -->
+    <style name="tbTextLabelLarge" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/tb_text_secondary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <style name="tbTextLabelMedium" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/tb_text_tertiary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+
+    <style name="tbTextLabelSmall" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/tb_text_tertiary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <!-- ============================================================
+         BODY — Standard reading text
+         ============================================================ -->
+    <style name="tbTextBodyLarge" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.4375</item>
+    </style>
+
+    <style name="tbTextBodyMedium" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.4375</item>
+    </style>
+
+    <style name="tbTextBodySmall" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/tb_text_secondary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.4375</item>
+    </style>
+
+    <!-- ============================================================
+         METADATA — timestamps, secondary info
+         ============================================================ -->
+    <style name="tbTextMeta" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/tb_text_tertiary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <!-- ============================================================
+         LABELS — Small UI labels
+         ============================================================ -->
+    <style name="tbTextCaption" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/tb_text_tertiary</item>
+        <item name="android:fontStyle">normal</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+
+    <!-- ============================================================
+         SPECIAL — Urgent, accent, score text
+         ============================================================ -->
+    <style name="tbTextUrgent" parent="tbTextBodyMedium">
+        <item name="android:textColor">@color/tb_urgent</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="tbTextAccent" parent="tbTextBodyMedium">
+        <item name="android:textColor">@color/tb_blue</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="tbTextScore" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/tb_blue</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+    <style name="tbTextScoreSub" parent="tbTextCaption">
+        <item name="android:textColor">@color/tb_muted</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+
+</resources>

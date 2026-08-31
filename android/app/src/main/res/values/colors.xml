@@ -1,15 +1,103 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <!-- ============================================================
+         TENDERBASE DESIGN SYSTEM — COLOURS (LIGHT)
+         ============================================================ -->
+
+    <!-- Core Brand -->
+    <color name="tb_blue">#2563EB</color>
+    <color name="tb_blue_dark">#1D4ED8</color>
+    <color name="tb_blue_light">#DBEAFE</color>
+    <color name="tb_blue_tint">#EFF6FF</color>
+
+    <!-- Ink / Backgrounds -->
+    <color name="tb_ink">#0B1220</color>
+    <color name="tb_navy">#111827</color>
+    <color name="tb_bg">#F8FAFC</color>
+    <color name="tb_surface">#FFFFFF</color>
+    <color name="tb_surface_elevated">#FFFFFF</color>
+
+    <!-- Borders & Muted -->
+    <color name="tb_border">#E5E7EB</color>
+    <color name="tb_border_strong">#D1D5DB</color>
+    <color name="tb_muted">#64748B</color>
+    <color name="tb_muted_light">#94A3B8</color>
+
+    <!-- Text on light -->
+    <color name="tb_text_primary">#0F172A</color>
+    <color name="tb_text_secondary">#334155</color>
+    <color name="tb_text_tertiary">#64748B</color>
+    <color name="tb_text_inverse">#FFFFFF</color>
+
+    <!-- Semantic -->
+    <color name="tb_success">#16A34A</color>
+    <color name="tb_success_light">#DCFCE7</color>
+    <color name="tb_warning">#D97706</color>
+    <color name="tb_warning_light">#FEF3C7</color>
+    <color name="tb_danger">#DC2626</color>
+    <color name="tb_danger_light">#FEE2E2</color>
+
+    <!-- Urgency / Closing Soon -->
+    <color name="tb_urgent">#DC2626</color>
+    <color name="tb_urgent_light">#FEE2E2</color>
+    <color name="tb_soon">#D97706</color>
+    <color name="tb_soon_light">#FEF3C7</color>
+
+    <!-- State -->
+    <color name="tb_ripple">#1A2563EB</color>
+    <color name="tb_hint">#94A3B8</color>
+    <color name="tb_divider">#E2E8F0</color>
+
+    <!-- Surface overlays -->
+    <color name="tb_sheet_bg">#FFFFFF</color>
+    <color name="tb_toolbar_bg">#FFFFFF</color>
+    <color name="tb_status_bar">#F8FAFC</color>
+    <color name="tb_nav_bar">#FFFFFF</color>
+
+    <!-- Score ring colours -->
+    <color name="tb_score_high">#16A34A</color>
+    <color name="tb_score_medium">#D97706</color>
+    <color name="tb_score_low">#DC2626</color>
+
+    <!-- ============================================================
+         DARK MODE
+         ============================================================ -->
+    <color name="tb_dark_ink">#F1F5F9</color>
+    <color name="tb_dark_bg">#0B1220</color>
+    <color name="tb_dark_surface">#111827</color>
+    <color name="tb_dark_surface_elevated">#1E293B</color>
+    <color name="tb_dark_border">#1E293B</color>
+    <color name="tb_dark_muted">#94A3B8</color>
+    <color name="tb_dark_text_primary">#F1F5F9</color>
+    <color name="tb_dark_text_secondary">#CBD5E1</color>
+    <color name="tb_dark_text_tertiary">#64748B</color>
+    <color name="tb_dark_divider">#1E293B</color>
+    <color name="tb_dark_toolbar_bg">#0B1220</color>
+    <color name="tb_dark_status_bar">#0B1220</color>
+    <color name="tb_dark_nav_bar">#0B1220</color>
+    <color name="tb_dark_sheet_bg">#111827</color>
+
+    <!-- ============================================================
+         BACKWARD-COMPATIBLE ALIASES
+         Existing layouts still reference these names. Alias them to
+         the TenderBase design tokens so they keep compiling and render
+         identically until each layout is migrated in a later phase.
+         Values below are the original hex values from the previous
+         colors.xml, preserved for a zero-visual-change migration.
+         ============================================================ -->
+
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
     <color name="primary">#1F6FEB</color>
     <color name="primaryDark">#134FB0</color>
     <color name="onPrimary">#FFFFFF</color>
     <color name="onPrimaryMuted">#D6E4FF</color>
-    <color name="background">#F5F7FA</color>
-    <color name="surface">#FFFFFF</color>
     <color name="text">#0F1520</color>
     <color name="textMuted">#37414F</color>
     <color name="urgent">#D93B3B</color>
     <color name="cardStroke">#E4E8EF</color>
     <color name="ripple">#1A1F6FEB</color>
     <color name="iconBackground">#1F6FEB</color>
+
 </resources>
