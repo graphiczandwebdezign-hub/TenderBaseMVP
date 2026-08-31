@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Material 3 theme. No action bar (we supply a MaterialToolbar). -->
+    <!-- Material 3 theme with purple primary color. No action bar (we supply a MaterialToolbar). -->
     <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryDark">@color/primaryDark</item>
         <item name="colorOnPrimary">@color/onPrimary</item>
-        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
         <item name="android:colorBackground">@color/background</item>
         <item name="colorSurface">@color/surface</item>
         <item name="android:statusBarColor">@color/primaryDark</item>
+        <item name="colorError">@color/urgent</item>
     </style>
 </resources>
