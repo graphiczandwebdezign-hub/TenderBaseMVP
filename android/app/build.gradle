@@ -17,12 +17,16 @@ android {
         versionName "1.2.1"
         vectorDrawables { useSupportLibrary true }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        
+        // Explicitly define BuildConfig fields to ensure they're generated
+        buildConfigField "boolean", "DEBUG", "true"
     }
 
     buildTypes {
         debug {
             applicationIdSuffix ".debug"
             debuggable true
+            buildConfigField "boolean", "DEBUG", "true"
         }
         release {
             // Sprint 11: real release hardening — shrink + obfuscate.
@@ -33,12 +37,14 @@ android {
             // installable APK from CI without secrets; swap in a dedicated
             // signing config before Play Store upload.
             signingConfig signingConfigs.debug
+            buildConfigField "boolean", "DEBUG", "false"
         }
     }
 
     buildFeatures {
         viewBinding true
         compose true
+        buildConfig true
     }
 
     composeOptions {
