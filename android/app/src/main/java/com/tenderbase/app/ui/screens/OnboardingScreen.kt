@@ -201,7 +201,13 @@ fun OnboardingScreen(
                 else -> Row(horizontalArrangement = Arrangement.spacedBy(TbDimens.spaceSm)) {
                     TbSecondaryButton(
                         text = stringResource(R.string.ob_notif_skip),
-                        onClick = onFinish,
+                        onClick = {
+                            if (!ClickGuard.tryClick()) return@TbSecondaryButton
+                            CrashReporter.breadcrumb("ob: maybe later tapped (skipping notification)")
+                            // Persist state BEFORE exiting (critical fix for crash on "Maybe later")
+                            vm.completeOnboarding()
+                            onFinish()
+                        },
                     )
                     TbPrimaryButton(
                         text = stringResource(R.string.ob_notif_enable),
