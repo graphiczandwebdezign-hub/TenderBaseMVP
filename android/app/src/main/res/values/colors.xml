@@ -1,15 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="primary">#1F6FEB</color>
-    <color name="primaryDark">#134FB0</color>
+    <!-- Primary: Purple/Violet accent for modern, premium feel -->
+    <color name="primary">#7C3AED</color>
+    <color name="primaryDark">#6D28D9</color>
     <color name="onPrimary">#FFFFFF</color>
-    <color name="onPrimaryMuted">#D6E4FF</color>
-    <color name="background">#F5F7FA</color>
+    <color name="onPrimaryMuted">#EDE9FE</color>
+
+    <!-- Secondary: Complementary pink/rose gradient accent -->
+    <color name="secondary">#EC4899</color>
+    <color name="secondaryDark">#BE185D</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <!-- Backgrounds and surfaces -->
+    <color name="background">#F8F7FF</color>
     <color name="surface">#FFFFFF</color>
-    <color name="text">#0F1520</color>
-    <color name="textMuted">#37414F</color>
-    <color name="urgent">#D93B3B</color>
-    <color name="cardStroke">#E4E8EF</color>
-    <color name="ripple">#1A1F6FEB</color>
-    <color name="iconBackground">#1F6FEB</color>
+
+    <!-- Text colors -->
+    <color name="text">#0F0A1A</color>
+    <color name="textMuted">#6B7280</color>
+
+    <!-- Alert and status colors -->
+    <color name="urgent">#DC2626</color>
+    <color name="warning">#F59E0B</color>
+    <color name="success">#10B981</color>
+
+    <!-- UI elements -->
+    <color name="cardStroke">#E9D5FF</color>
+    <color name="ripple">#1A7C3AED</color>
+    <color name="iconBackground">#7C3AED</color>
+
+    <!-- Gradient accents (for future use) -->
+    <color name="gradientStart">#7C3AED</color>
+    <color name="gradientEnd">#EC4899</color>
 </resources>
