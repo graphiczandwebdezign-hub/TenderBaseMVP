@@ -78,4 +78,26 @@
     <color name="tb_dark_nav_bar">#0B1220</color>
     <color name="tb_dark_sheet_bg">#111827</color>
 
+    <!-- ============================================================
+         BACKWARD-COMPATIBLE ALIASES
+         Existing layouts still reference these names. Alias them to
+         the TenderBase design tokens so they keep compiling and render
+         identically until each layout is migrated in a later phase.
+         Values below are the original hex values from the previous
+         colors.xml, preserved for a zero-visual-change migration.
+         ============================================================ -->
+
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#1F6FEB</color>
+    <color name="primaryDark">#134FB0</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="onPrimaryMuted">#D6E4FF</color>
+    <color name="text">#0F1520</color>
+    <color name="textMuted">#37414F</color>
+    <color name="urgent">#D93B3B</color>
+    <color name="cardStroke">#E4E8EF</color>
+    <color name="ripple">#1A1F6FEB</color>
+    <color name="iconBackground">#1F6FEB</color>
+
 </resources>
