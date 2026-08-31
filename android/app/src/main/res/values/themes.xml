@@ -1,13 +1,171 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Material 3 theme. No action bar (we supply a MaterialToolbar). -->
-    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primaryDark</item>
-        <item name="colorOnPrimary">@color/onPrimary</item>
-        <item name="colorSecondary">@color/primary</item>
-        <item name="android:colorBackground">@color/background</item>
-        <item name="colorSurface">@color/surface</item>
-        <item name="android:statusBarColor">@color/primaryDark</item>
+
+    <!-- ============================================================
+         TENDERBASE DESIGN SYSTEM — THEME
+         Material 3 foundation, custom TenderBase tokens applied
+         ============================================================ -->
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Brand -->
+        <item name="colorPrimary">@color/tb_blue</item>
+        <item name="colorPrimaryDark">@color/tb_blue_dark</item>
+        <item name="colorOnPrimary">@color/tb_text_inverse</item>
+        <item name="colorSecondary">@color/tb_blue</item>
+        <item name="colorOnSecondary">@color/tb_text_inverse</item>
+
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">@color/tb_bg</item>
+        <item name="colorSurface">@color/tb_surface</item>
+        <item name="colorOnSurface">@color/tb_text_primary</item>
+        <item name="colorSurfaceVariant">@color/tb_bg</item>
+        <item name="colorOnSurfaceVariant">@color/tb_text_secondary</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/tb_danger</item>
+        <item name="colorOnError">@color/tb_text_inverse</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/tb_status_bar</item>
+        <item name="android:navigationBarColor">@color/tb_nav_bar</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Component attributes -->
+        <item name="materialCardViewStyle">@style/TenderBase.CardView</item>
+        <item name="materialButtonStyle">@style/TenderBase.Button.Primary</item>
+        <item name="chipStyle">@style/TenderBase.Chip</item>
     </style>
+
+    <!-- ============================================================
+         DARK THEME
+         ============================================================ -->
+    <style name="AppTheme.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/tb_blue</item>
+        <item name="colorPrimaryDark">@color/tb_blue_dark</item>
+        <item name="colorOnPrimary">@color/tb_text_inverse</item>
+        <item name="colorSecondary">@color/tb_blue</item>
+        <item name="colorOnSecondary">@color/tb_text_inverse</item>
+        <item name="android:colorBackground">@color/tb_dark_bg</item>
+        <item name="colorSurface">@color/tb_dark_surface</item>
+        <item name="colorOnSurface">@color/tb_dark_text_primary</item>
+        <item name="colorSurfaceVariant">@color/tb_dark_surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/tb_dark_text_secondary</item>
+        <item name="colorError">@color/tb_danger</item>
+        <item name="colorOnError">@color/tb_text_inverse</item>
+        <item name="android:statusBarColor">@color/tb_dark_status_bar</item>
+        <item name="android:navigationBarColor">@color/tb_dark_nav_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="materialCardViewStyle">@style/TenderBase.CardView</item>
+        <item name="materialButtonStyle">@style/TenderBase.Button.Primary</item>
+        <item name="chipStyle">@style/TenderBase.Chip</item>
+    </style>
+
+    <!-- ============================================================
+         COMPONENT STYLES
+         ============================================================ -->
+
+    <!-- Card View -->
+    <style name="TenderBase.CardView" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/tb_surface</item>
+        <item name="cardCornerRadius">@dimen/tb_card_radius</item>
+        <item name="cardElevation">@dimen/tb_card_elevation</item>
+        <item name="strokeWidth">@dimen/tb_card_stroke</item>
+        <item name="strokeColor">@color/tb_border</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+        <item name="contentPadding">0dp</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="TenderBase.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/tb_btn_min_height</item>
+        <item name="cornerRadius">@dimen/tb_btn_radius</item>
+        <item name="android:paddingStart">@dimen/tb_btn_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/tb_btn_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/tb_btn_padding_vertical</item>
+        <item name="android:paddingBottom">@dimen/tb_btn_padding_vertical</item>
+        <item name="backgroundTint">@color/tb_blue</item>
+        <item name="android:textColor">@color/tb_text_inverse</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+    </style>
+
+    <style name="TenderBase.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/tb_btn_min_height</item>
+        <item name="cornerRadius">@dimen/tb_btn_radius</item>
+        <item name="strokeColor">@color/tb_border_strong</item>
+        <item name="android:textColor">@color/tb_text_primary</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+    </style>
+
+    <style name="TenderBase.Button.Tertiary" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">@dimen/tb_btn_min_height</item>
+        <item name="android:textColor">@color/tb_blue</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+    </style>
+
+    <style name="TenderBase.Button.Icon" parent="Widget.Material3.Button.IconButton">
+        <item name="android:minWidth">@dimen/tb_touch_min</item>
+        <item name="android:minHeight">@dimen/tb_touch_min</item>
+        <item name="iconTint">@color/tb_text_secondary</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+    </style>
+
+    <!-- Chip -->
+    <style name="TenderBase.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipMinHeight">@dimen/tb_chip_height</item>
+        <item name="chipCornerRadius">@dimen/tb_chip_radius</item>
+        <item name="android:paddingStart">@dimen/tb_chip_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/tb_chip_padding_horizontal</item>
+        <item name="chipBackgroundColor">@color/tb_bg</item>
+        <item name="android:textColor">@color/tb_text_secondary</item>
+        <item name="chipStrokeColor">@color/tb_border</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeVisible">false</item>
+        <item name="chipSelectedTextColor">@color/tb_blue</item>
+        <item name="chipSelectedIconVisible">false</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/tb_ripple</item>
+    </style>
+
+    <style name="TenderBase.Chip.Selected" parent="TenderBase.Chip">
+        <item name="chipBackgroundColor">@color/tb_blue_light</item>
+        <item name="android:textColor">@color/tb_blue_dark</item>
+        <item name="chipStrokeColor">@color/tb_blue_light</item>
+    </style>
+
+    <!-- Text Input -->
+    <style name="TenderBase.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/tb_card_radius_small</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/tb_card_radius_small</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/tb_card_radius_small</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/tb_card_radius_small</item>
+        <item name="boxStrokeColor">@color/tb_border_strong</item>
+        <item name="hintTextColor">@color/tb_blue</item>
+        <item name="boxBackgroundColor">@color/tb_surface</item>
+    </style>
+
+    <!-- Bottom Sheet -->
+    <style name="TenderBase.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/tb_sheet_bg</item>
+        <item name="shapeAppearance">@style/TenderBase.ShapeAppearance.Sheet</item>
+    </style>
+
+    <!-- Shape appearances -->
+    <style name="TenderBase.ShapeAppearance.Sheet" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSizeTopLeft">@dimen/tb_card_radius</item>
+        <item name="cornerSizeTopRight">@dimen/tb_card_radius</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="TenderBase.ShapeAppearance.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/tb_card_radius</item>
+    </style>
+
+    <style name="TenderBase.ShapeAppearance.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/tb_btn_radius</item>
+    </style>
+
 </resources>

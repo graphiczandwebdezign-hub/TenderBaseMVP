@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================
+         TENDERBASE DESIGN SYSTEM — SPACING & DIMENSIONS
+         Base unit: 4dp
+         ============================================================ -->
+
+    <!-- Spacing scale -->
+    <dimen name="tb_spacing_xxs">2dp</dimen>
+    <dimen name="tb_spacing_xs">4dp</dimen>
+    <dimen name="tb_spacing_s">8dp</dimen>
+    <dimen name="tb_spacing_m">12dp</dimen>
+    <dimen name="tb_spacing_l">16dp</dimen>
+    <dimen name="tb_spacing_xl">24dp</dimen>
+    <dimen name="tb_spacing_xxl">32dp</dimen>
+    <dimen name="tb_spacing_xxxl">48dp</dimen>
+
+    <!-- Screen margins -->
+    <dimen name="tb_screen_margin">16dp</dimen>
+    <dimen name="tb_screen_margin_compact">12dp</dimen>
+
+    <!-- Card dimensions -->
+    <dimen name="tb_card_radius">12dp</dimen>
+    <dimen name="tb_card_radius_small">8dp</dimen>
+    <dimen name="tb_card_elevation">0dp</dimen>
+    <dimen name="tb_card_stroke">1dp</dimen>
+    <dimen name="tb_card_padding">16dp</dimen>
+
+    <!-- Button dimensions -->
+    <dimen name="tb_btn_radius">10dp</dimen>
+    <dimen name="tb_btn_radius_pill">999dp</dimen>
+    <dimen name="tb_btn_padding_vertical">12dp</dimen>
+    <dimen name="tb_btn_padding_horizontal">20dp</dimen>
+    <dimen name="tb_btn_min_height">44dp</dimen>
+
+    <!-- Chip dimensions -->
+    <dimen name="tb_chip_radius">999dp</dimen>
+    <dimen name="tb_chip_height">28dp</dimen>
+    <dimen name="tb_chip_padding_horizontal">12dp</dimen>
+
+    <!-- Search bar -->
+    <dimen name="tb_search_height">48dp</dimen>
+    <dimen name="tb_search_radius">12dp</dimen>
+
+    <!-- Toolbar -->
+    <dimen name="tb_toolbar_height">56dp</dimen>
+    <dimen name="tb_toolbar_subtitle_height">24dp</dimen>
+
+    <!-- Bottom nav -->
+    <dimen name="tb_bottom_nav_height">80dp</dimen>
+
+    <!-- Navigation drawer -->
+    <dimen name="tb_drawer_width">320dp</dimen>
+
+    <!-- Icon sizes -->
+    <dimen name="tb_icon_xs">14dp</dimen>
+    <dimen name="tb_icon_sm">18dp</dimen>
+    <dimen name="tb_icon_md">22dp</dimen>
+    <dimen name="tb_icon_lg">24dp</dimen>
+    <dimen name="tb_icon_xl">28dp</dimen>
+    <dimen name="tb_icon_xxl">36dp</dimen>
+    <dimen name="tb_icon_doc">20dp</dimen>
+
+    <!-- Score ring -->
+    <dimen name="tb_score_size_sm">36dp</dimen>
+    <dimen name="tb_score_size_md">48dp</dimen>
+    <dimen name="tb_score_size_lg">64dp</dimen>
+    <dimen name="tb_score_stroke">3dp</dimen>
+
+    <!-- Stats cards -->
+    <dimen name="tb_stat_card_height">80dp</dimen>
+
+    <!-- Touch targets (accessibility minimum) -->
+    <dimen name="tb_touch_min">44dp</dimen>
+    <dimen name="tb_touch_preferred">48dp</dimen>
+
+    <!-- Divider -->
+    <dimen name="tb_divider_height">1dp</dimen>
+    <dimen name="tb_divider_margin">16dp</dimen>
+
+</resources>
